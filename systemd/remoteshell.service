@@ -1,0 +1,21 @@
+[Unit]
+Description=RemoteShell Web Terminal
+After=network.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+ExecStart=/usr/bin/remoteshell start
+ExecStop=/usr/bin/remoteshell stop
+Restart=always
+RestartSec=10
+PIDFile=/var/run/remoteshell.pid
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=remoteshell
+WorkingDirectory=/
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

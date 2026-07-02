@@ -1,0 +1,25 @@
+# Binaries
+remoteshell
+*.exe
+*.test
+*.out
+
+# Frontend
+web/dist/
+web/node_modules/
+web/.vite/
+web/.svelte-kit/
+
+# Config (jangan commit)
+config.yaml
+/etc/remoteshell/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
